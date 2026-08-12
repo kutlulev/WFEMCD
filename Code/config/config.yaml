@@ -1,0 +1,5 @@
+multiplier_reps: 9999
+generic_simulation_reps: 1000
+generic_simulation_seed: 20260607
+processed_simulation_reps: 200
+processed_simulation_seed: 20260609
